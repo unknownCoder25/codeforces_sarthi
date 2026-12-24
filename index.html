@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codeforces Companion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="index.html">Codeforces Companion</a>
+    <nav>
+      <a href="#profile">Profile</a>
+      <a href="#problems">Problems</a>
+      <a href="#contests">Contests</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>See where you stand, then pick what to solve next.</h1>
+      <form class="search">
+        <label for="handle">Codeforces handle</label>
+        <div>
+          <input id="handle" type="text" placeholder="e.g. tourist" autocomplete="off">
+          <button type="button">Show profile</button>
+        </div>
+      </form>
+      <ol class="ladder" aria-label="Rating ranks">
+        <li class="newbie">Newbie<small>0+</small></li>
+        <li class="pupil">Pupil<small>1200+</small></li>
+        <li class="specialist">Specialist<small>1400+</small></li>
+        <li class="expert">Expert<small>1600+</small></li>
+        <li class="cm">Candidate Master<small>1900+</small></li>
+        <li class="master">Master<small>2100+</small></li>
+      </ol>
+    </section>
+
+    <section id="profile">
+      <h2>Profile</h2>
+      <p class="note">Sample data</p>
+      <div class="profile">
+        <div>
+          <h3>sample_user</h3>
+          <p class="rank">Specialist</p>
+        </div>
+        <dl>
+          <div><dt>Rating</dt><dd>1452</dd></div>
+          <div><dt>Max rating</dt><dd>1510</dd></div>
+          <div><dt>Solved</dt><dd>214</dd></div>
+          <div><dt>Contests</dt><dd>18</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="problems">
+      <h2>Recommended problems</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Problem</th><th>Topic</th><th>Rating</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://codeforces.com/problemset/problem/4/A">4A Watermelon</a></td><td>Math</td><td>800</td></tr>
+            <tr><td><a href="https://codeforces.com/problemset/problem/71/A">71A Way Too Long Words</a></td><td>Strings</td><td>800</td></tr>
+            <tr><td><a href="https://codeforces.com/problemset/problem/158/A">158A Next Round</a></td><td>Implementation</td><td>800</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="contests">
+      <h2>Upcoming contests</h2>
+      <ul class="contests">
+        <li><strong>Sample Round (Div. 2)</strong><span>Date and time will appear here</span></li>
+        <li><strong>Sample Educational Round</strong><span>Date and time will appear here</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>A student project. Not affiliated with Codeforces.</footer>
+</body>
+</html>
